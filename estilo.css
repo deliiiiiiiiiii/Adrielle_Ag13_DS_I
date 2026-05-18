@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+/* Container usando Flexbox */
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Estilo padrão das seções */
+.secao {
+    flex: 1;
+    min-width: 300px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Títulos das seções */
+.titulo-secao {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Parágrafos */
+p {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Efeito ao passar o mouse */
+.secao:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
