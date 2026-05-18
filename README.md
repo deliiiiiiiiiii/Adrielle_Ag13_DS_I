@@ -1,4 +1,4 @@
-##Este projeto foi desenvolvido como atividade da Agenda 13 – CSS.
+Este projeto foi desenvolvido como atividade da Agenda 13 – CSS.
 
 O objetivo da atividade foi criar uma página web temática utilizando HTML e CSS, aplicando conceitos de estilização, organização visual e layout responsivo com Flexbox.
 
@@ -17,7 +17,7 @@ A página foi dividida em três seções principais:
 🎮Games e Tecnologia.
 
 
-##Cada seção contém:
+Cada seção contém:
 
 📌Títulos;
 
